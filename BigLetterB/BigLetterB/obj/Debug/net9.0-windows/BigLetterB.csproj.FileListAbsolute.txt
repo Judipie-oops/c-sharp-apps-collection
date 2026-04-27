@@ -1,0 +1,16 @@
+P:\scripts\c#\BigLetterB\BigLetterB\bin\Debug\net9.0-windows\BigLetterB.exe
+P:\scripts\c#\BigLetterB\BigLetterB\bin\Debug\net9.0-windows\BigLetterB.deps.json
+P:\scripts\c#\BigLetterB\BigLetterB\bin\Debug\net9.0-windows\BigLetterB.runtimeconfig.json
+P:\scripts\c#\BigLetterB\BigLetterB\bin\Debug\net9.0-windows\BigLetterB.dll
+P:\scripts\c#\BigLetterB\BigLetterB\bin\Debug\net9.0-windows\BigLetterB.pdb
+P:\scripts\c#\BigLetterB\BigLetterB\obj\Debug\net9.0-windows\BigLetterB.Form1.resources
+P:\scripts\c#\BigLetterB\BigLetterB\obj\Debug\net9.0-windows\BigLetterB.csproj.GenerateResource.cache
+P:\scripts\c#\BigLetterB\BigLetterB\obj\Debug\net9.0-windows\BigLetterB.GeneratedMSBuildEditorConfig.editorconfig
+P:\scripts\c#\BigLetterB\BigLetterB\obj\Debug\net9.0-windows\BigLetterB.AssemblyInfoInputs.cache
+P:\scripts\c#\BigLetterB\BigLetterB\obj\Debug\net9.0-windows\BigLetterB.AssemblyInfo.cs
+P:\scripts\c#\BigLetterB\BigLetterB\obj\Debug\net9.0-windows\BigLetterB.csproj.CoreCompileInputs.cache
+P:\scripts\c#\BigLetterB\BigLetterB\obj\Debug\net9.0-windows\BigLetterB.dll
+P:\scripts\c#\BigLetterB\BigLetterB\obj\Debug\net9.0-windows\refint\BigLetterB.dll
+P:\scripts\c#\BigLetterB\BigLetterB\obj\Debug\net9.0-windows\BigLetterB.pdb
+P:\scripts\c#\BigLetterB\BigLetterB\obj\Debug\net9.0-windows\BigLetterB.genruntimeconfig.cache
+P:\scripts\c#\BigLetterB\BigLetterB\obj\Debug\net9.0-windows\ref\BigLetterB.dll

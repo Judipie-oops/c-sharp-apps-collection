@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "P:\\scripts\\c#\\C# Regional Student\\C# Regional Student\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E189E-EA68-49B4-A268-D5CAFC87CEF7}|Conversion1\\ChamaBasinMiner.csproj|p:\\scripts\\c#\\c# regional student\\c# regional student\\conversion1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3F9E189E-EA68-49B4-A268-D5CAFC87CEF7}|Conversion1\\ChamaBasinMiner.csproj|solutionrelative:conversion1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E189E-EA68-49B4-A268-D5CAFC87CEF7}|Conversion1\\ChamaBasinMiner.csproj|p:\\scripts\\c#\\c# regional student\\c# regional student\\conversion1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E189E-EA68-49B4-A268-D5CAFC87CEF7}|Conversion1\\ChamaBasinMiner.csproj|solutionrelative:conversion1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 145,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "P:\\scripts\\c#\\C# Regional Student\\C# Regional Student\\Conversion1\\Form1.cs",
+              "RelativeDocumentMoniker": "Conversion1\\Form1.cs",
+              "ToolTip": "P:\\scripts\\c#\\C# Regional Student\\C# Regional Student\\Conversion1\\Form1.cs [Design]",
+              "RelativeToolTip": "Conversion1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:17:43.201Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 255,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "P:\\scripts\\c#\\C# Regional Student\\C# Regional Student\\Conversion1\\Form1.cs",
+              "RelativeDocumentMoniker": "Conversion1\\Form1.cs",
+              "ToolTip": "P:\\scripts\\c#\\C# Regional Student\\C# Regional Student\\Conversion1\\Form1.cs",
+              "RelativeToolTip": "Conversion1\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:18:03.185Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 284,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

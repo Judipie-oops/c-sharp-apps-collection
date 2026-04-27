@@ -1,0 +1,11 @@
+P:\scripts\c#\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.csproj.AssemblyReference.cache
+P:\scripts\c#\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.exe.config
+P:\scripts\c#\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.Form1.resources
+P:\scripts\c#\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.Properties.Resources.resources
+P:\scripts\c#\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.csproj.GenerateResource.cache
+P:\scripts\c#\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.csproj.CoreCompileInputs.cache
+P:\scripts\c#\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.exe
+P:\scripts\c#\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.pdb
+P:\scripts\c#\HorseRaceAppSetup\HorseRaceAppSetup\bin\Debug\HorseRaceAppSetup.exe.config
+P:\scripts\c#\HorseRaceAppSetup\HorseRaceAppSetup\bin\Debug\HorseRaceAppSetup.exe
+P:\scripts\c#\HorseRaceAppSetup\HorseRaceAppSetup\bin\Debug\HorseRaceAppSetup.pdb

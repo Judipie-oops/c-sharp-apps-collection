@@ -1,0 +1,33 @@
+C:\Users\PS27JHakes\Downloads\330 C # Programming Regional Student File\330 C # Programming Regional Student File\Regional_C_Sharp_STUDENT\Regional_C_Sharp_STUDENT\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.csproj.AssemblyReference.cache
+C:\Users\PS27JHakes\Downloads\330 C # Programming Regional Student File\330 C # Programming Regional Student File\Regional_C_Sharp_STUDENT\Regional_C_Sharp_STUDENT\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.Form1.resources
+C:\Users\PS27JHakes\Downloads\330 C # Programming Regional Student File\330 C # Programming Regional Student File\Regional_C_Sharp_STUDENT\Regional_C_Sharp_STUDENT\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.Properties.Resources.resources
+C:\Users\PS27JHakes\Downloads\330 C # Programming Regional Student File\330 C # Programming Regional Student File\Regional_C_Sharp_STUDENT\Regional_C_Sharp_STUDENT\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.csproj.GenerateResource.cache
+C:\Users\PS27JHakes\Downloads\330 C # Programming Regional Student File\330 C # Programming Regional Student File\Regional_C_Sharp_STUDENT\Regional_C_Sharp_STUDENT\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.csproj.CoreCompileInputs.cache
+C:\Users\PS27JHakes\Downloads\330 C # Programming Regional Student File\330 C # Programming Regional Student File\Regional_C_Sharp_STUDENT\Regional_C_Sharp_STUDENT\Regional_C_Sharp\bin\Debug\Regional_C_Sharp.exe.config
+C:\Users\PS27JHakes\Downloads\330 C # Programming Regional Student File\330 C # Programming Regional Student File\Regional_C_Sharp_STUDENT\Regional_C_Sharp_STUDENT\Regional_C_Sharp\bin\Debug\Regional_C_Sharp.exe
+C:\Users\PS27JHakes\Downloads\330 C # Programming Regional Student File\330 C # Programming Regional Student File\Regional_C_Sharp_STUDENT\Regional_C_Sharp_STUDENT\Regional_C_Sharp\bin\Debug\Regional_C_Sharp.pdb
+C:\Users\PS27JHakes\Downloads\330 C # Programming Regional Student File\330 C # Programming Regional Student File\Regional_C_Sharp_STUDENT\Regional_C_Sharp_STUDENT\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.exe
+C:\Users\PS27JHakes\Downloads\330 C # Programming Regional Student File\330 C # Programming Regional Student File\Regional_C_Sharp_STUDENT\Regional_C_Sharp_STUDENT\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.pdb
+C:\Users\PS27JHakes\Downloads\330 C # Programming Regional Student File\330 C # Programming Regional Student File\Regional_C_Sharp_STUDENT\Regional_C_Sharp_STUDENT\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.exe.config
+P:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\bin\Debug\Regional_C_Sharp.exe.config
+P:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\bin\Debug\Regional_C_Sharp.exe
+P:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\bin\Debug\Regional_C_Sharp.pdb
+P:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.csproj.AssemblyReference.cache
+P:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.exe.config
+P:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.Form1.resources
+P:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.Properties.Resources.resources
+P:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.csproj.GenerateResource.cache
+P:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.csproj.CoreCompileInputs.cache
+P:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.exe
+P:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.pdb
+D:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\bin\Debug\Regional_C_Sharp.exe.config
+D:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\bin\Debug\Regional_C_Sharp.exe
+D:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\bin\Debug\Regional_C_Sharp.pdb
+D:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.csproj.AssemblyReference.cache
+D:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.exe.config
+D:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.Form1.resources
+D:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.Properties.Resources.resources
+D:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.csproj.GenerateResource.cache
+D:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.csproj.CoreCompileInputs.cache
+D:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.exe
+D:\scripts\c#\Regional_C_Sharp_00206569\Regional_C_Sharp_00206569\Regional_C_Sharp\obj\Debug\Regional_C_Sharp.pdb

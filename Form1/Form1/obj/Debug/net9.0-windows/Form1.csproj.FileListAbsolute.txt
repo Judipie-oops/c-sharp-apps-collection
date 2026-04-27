@@ -1,0 +1,16 @@
+P:\scripts\c#\Form1\Form1\bin\Debug\net9.0-windows\Form1.exe
+P:\scripts\c#\Form1\Form1\bin\Debug\net9.0-windows\Form1.deps.json
+P:\scripts\c#\Form1\Form1\bin\Debug\net9.0-windows\Form1.runtimeconfig.json
+P:\scripts\c#\Form1\Form1\bin\Debug\net9.0-windows\Form1.dll
+P:\scripts\c#\Form1\Form1\bin\Debug\net9.0-windows\Form1.pdb
+P:\scripts\c#\Form1\Form1\obj\Debug\net9.0-windows\Form1.frm67.resources
+P:\scripts\c#\Form1\Form1\obj\Debug\net9.0-windows\Form1.csproj.GenerateResource.cache
+P:\scripts\c#\Form1\Form1\obj\Debug\net9.0-windows\Form1.GeneratedMSBuildEditorConfig.editorconfig
+P:\scripts\c#\Form1\Form1\obj\Debug\net9.0-windows\Form1.AssemblyInfoInputs.cache
+P:\scripts\c#\Form1\Form1\obj\Debug\net9.0-windows\Form1.AssemblyInfo.cs
+P:\scripts\c#\Form1\Form1\obj\Debug\net9.0-windows\Form1.csproj.CoreCompileInputs.cache
+P:\scripts\c#\Form1\Form1\obj\Debug\net9.0-windows\Form1.dll
+P:\scripts\c#\Form1\Form1\obj\Debug\net9.0-windows\refint\Form1.dll
+P:\scripts\c#\Form1\Form1\obj\Debug\net9.0-windows\Form1.pdb
+P:\scripts\c#\Form1\Form1\obj\Debug\net9.0-windows\Form1.genruntimeconfig.cache
+P:\scripts\c#\Form1\Form1\obj\Debug\net9.0-windows\ref\Form1.dll

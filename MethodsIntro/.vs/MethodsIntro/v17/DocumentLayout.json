@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "P:\\scripts\\c#\\MethodsIntro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F8281F19-2EF6-4725-A6EC-365613D7C6D3}|MethodsIntro\\MethodsIntro.csproj|p:\\scripts\\c#\\methodsintro\\methodsintro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8281F19-2EF6-4725-A6EC-365613D7C6D3}|MethodsIntro\\MethodsIntro.csproj|solutionrelative:methodsintro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8281F19-2EF6-4725-A6EC-365613D7C6D3}|MethodsIntro\\MethodsIntro.csproj|p:\\scripts\\c#\\methodsintro\\methodsintro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F8281F19-2EF6-4725-A6EC-365613D7C6D3}|MethodsIntro\\MethodsIntro.csproj|solutionrelative:methodsintro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8281F19-2EF6-4725-A6EC-365613D7C6D3}|MethodsIntro\\MethodsIntro.csproj|p:\\scripts\\c#\\methodsintro\\methodsintro\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8281F19-2EF6-4725-A6EC-365613D7C6D3}|MethodsIntro\\MethodsIntro.csproj|solutionrelative:methodsintro\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8281F19-2EF6-4725-A6EC-365613D7C6D3}|MethodsIntro\\MethodsIntro.csproj|p:\\scripts\\c#\\methodsintro\\methodsintro\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8281F19-2EF6-4725-A6EC-365613D7C6D3}|MethodsIntro\\MethodsIntro.csproj|solutionrelative:methodsintro\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8281F19-2EF6-4725-A6EC-365613D7C6D3}|MethodsIntro\\MethodsIntro.csproj|p:\\scripts\\c#\\methodsintro\\methodsintro\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8281F19-2EF6-4725-A6EC-365613D7C6D3}|MethodsIntro\\MethodsIntro.csproj|solutionrelative:methodsintro\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 5,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "P:\\scripts\\c#\\MethodsIntro\\MethodsIntro\\Form1.cs",
+              "RelativeDocumentMoniker": "MethodsIntro\\Form1.cs",
+              "ToolTip": "P:\\scripts\\c#\\MethodsIntro\\MethodsIntro\\Form1.cs [Design]",
+              "RelativeToolTip": "MethodsIntro\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T14:15:27.508Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 15,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "P:\\scripts\\c#\\MethodsIntro\\MethodsIntro\\Form1.cs",
+              "RelativeDocumentMoniker": "MethodsIntro\\Form1.cs",
+              "ToolTip": "P:\\scripts\\c#\\MethodsIntro\\MethodsIntro\\Form1.cs",
+              "RelativeToolTip": "MethodsIntro\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T14:24:41.008Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cat.cs",
+              "DocumentMoniker": "P:\\scripts\\c#\\MethodsIntro\\MethodsIntro\\Cat.cs",
+              "RelativeDocumentMoniker": "MethodsIntro\\Cat.cs",
+              "ToolTip": "P:\\scripts\\c#\\MethodsIntro\\MethodsIntro\\Cat.cs",
+              "RelativeToolTip": "MethodsIntro\\Cat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:09:00.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bird.cs",
+              "DocumentMoniker": "P:\\scripts\\c#\\MethodsIntro\\MethodsIntro\\Bird.cs",
+              "RelativeDocumentMoniker": "MethodsIntro\\Bird.cs",
+              "ToolTip": "P:\\scripts\\c#\\MethodsIntro\\MethodsIntro\\Bird.cs",
+              "RelativeToolTip": "MethodsIntro\\Bird.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:40:48.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "P:\\scripts\\c#\\MethodsIntro\\MethodsIntro\\Animal.cs",
+              "RelativeDocumentMoniker": "MethodsIntro\\Animal.cs",
+              "ToolTip": "P:\\scripts\\c#\\MethodsIntro\\MethodsIntro\\Animal.cs",
+              "RelativeToolTip": "MethodsIntro\\Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:28:57.229Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

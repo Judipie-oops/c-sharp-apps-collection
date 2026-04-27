@@ -1,0 +1,17 @@
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\bin\Debug\net9.0-windows\InputOutputNumbersVariables.exe
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\bin\Debug\net9.0-windows\InputOutputNumbersVariables.deps.json
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\bin\Debug\net9.0-windows\InputOutputNumbersVariables.runtimeconfig.json
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\bin\Debug\net9.0-windows\InputOutputNumbersVariables.dll
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\bin\Debug\net9.0-windows\InputOutputNumbersVariables.pdb
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\obj\Debug\net9.0-windows\InputOutputNumbersVariables.frmMain.resources
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\obj\Debug\net9.0-windows\InputOutputNumbersVariables.csproj.GenerateResource.cache
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\obj\Debug\net9.0-windows\InputOutputNumbersVariables.GeneratedMSBuildEditorConfig.editorconfig
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\obj\Debug\net9.0-windows\InputOutputNumbersVariables.AssemblyInfoInputs.cache
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\obj\Debug\net9.0-windows\InputOutputNumbersVariables.AssemblyInfo.cs
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\obj\Debug\net9.0-windows\InputOutputNumbersVariables.csproj.CoreCompileInputs.cache
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\obj\Debug\net9.0-windows\InputOutputNumbersVariables.dll
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\obj\Debug\net9.0-windows\refint\InputOutputNumbersVariables.dll
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\obj\Debug\net9.0-windows\InputOutputNumbersVariables.pdb
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\obj\Debug\net9.0-windows\InputOutputNumbersVariables.genruntimeconfig.cache
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\obj\Debug\net9.0-windows\ref\InputOutputNumbersVariables.dll
+P:\scripts\c#\InputOutputNumbersVariables\InputOutputNumbersVariables\obj\Debug\net9.0-windows\InputOutputNumbersVariables.frmTip.resources

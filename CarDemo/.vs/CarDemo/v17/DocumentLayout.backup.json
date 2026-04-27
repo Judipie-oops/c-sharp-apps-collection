@@ -1,0 +1,63 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "P:\\scripts\\c#\\CarDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{73D6C993-F78C-45BA-A445-703140CE4F19}|CarDemo\\CarDemo.csproj|p:\\scripts\\c#\\cardemo\\cardemo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73D6C993-F78C-45BA-A445-703140CE4F19}|CarDemo\\CarDemo.csproj|solutionrelative:cardemo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73D6C993-F78C-45BA-A445-703140CE4F19}|CarDemo\\CarDemo.csproj|p:\\scripts\\c#\\cardemo\\cardemo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73D6C993-F78C-45BA-A445-703140CE4F19}|CarDemo\\CarDemo.csproj|solutionrelative:cardemo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 2,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "P:\\scripts\\c#\\CarDemo\\CarDemo\\Form1.cs",
+              "RelativeDocumentMoniker": "CarDemo\\Form1.cs",
+              "ToolTip": "P:\\scripts\\c#\\CarDemo\\CarDemo\\Form1.cs [Design]",
+              "RelativeToolTip": "CarDemo\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T13:33:06.551Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 8,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "P:\\scripts\\c#\\CarDemo\\CarDemo\\Form1.cs",
+              "RelativeDocumentMoniker": "CarDemo\\Form1.cs",
+              "ToolTip": "P:\\scripts\\c#\\CarDemo\\CarDemo\\Form1.cs",
+              "RelativeToolTip": "CarDemo\\Form1.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswCcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T13:34:46.087Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

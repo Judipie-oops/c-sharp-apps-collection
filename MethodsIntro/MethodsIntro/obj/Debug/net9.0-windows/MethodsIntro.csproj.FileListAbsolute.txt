@@ -1,0 +1,16 @@
+P:\scripts\c#\MethodsIntro\MethodsIntro\bin\Debug\net9.0-windows\MethodsIntro.exe
+P:\scripts\c#\MethodsIntro\MethodsIntro\bin\Debug\net9.0-windows\MethodsIntro.deps.json
+P:\scripts\c#\MethodsIntro\MethodsIntro\bin\Debug\net9.0-windows\MethodsIntro.runtimeconfig.json
+P:\scripts\c#\MethodsIntro\MethodsIntro\bin\Debug\net9.0-windows\MethodsIntro.dll
+P:\scripts\c#\MethodsIntro\MethodsIntro\bin\Debug\net9.0-windows\MethodsIntro.pdb
+P:\scripts\c#\MethodsIntro\MethodsIntro\obj\Debug\net9.0-windows\MethodsIntro.Form1.resources
+P:\scripts\c#\MethodsIntro\MethodsIntro\obj\Debug\net9.0-windows\MethodsIntro.csproj.GenerateResource.cache
+P:\scripts\c#\MethodsIntro\MethodsIntro\obj\Debug\net9.0-windows\MethodsIntro.GeneratedMSBuildEditorConfig.editorconfig
+P:\scripts\c#\MethodsIntro\MethodsIntro\obj\Debug\net9.0-windows\MethodsIntro.AssemblyInfoInputs.cache
+P:\scripts\c#\MethodsIntro\MethodsIntro\obj\Debug\net9.0-windows\MethodsIntro.AssemblyInfo.cs
+P:\scripts\c#\MethodsIntro\MethodsIntro\obj\Debug\net9.0-windows\MethodsIntro.csproj.CoreCompileInputs.cache
+P:\scripts\c#\MethodsIntro\MethodsIntro\obj\Debug\net9.0-windows\MethodsIntro.dll
+P:\scripts\c#\MethodsIntro\MethodsIntro\obj\Debug\net9.0-windows\refint\MethodsIntro.dll
+P:\scripts\c#\MethodsIntro\MethodsIntro\obj\Debug\net9.0-windows\MethodsIntro.pdb
+P:\scripts\c#\MethodsIntro\MethodsIntro\obj\Debug\net9.0-windows\MethodsIntro.genruntimeconfig.cache
+P:\scripts\c#\MethodsIntro\MethodsIntro\obj\Debug\net9.0-windows\ref\MethodsIntro.dll

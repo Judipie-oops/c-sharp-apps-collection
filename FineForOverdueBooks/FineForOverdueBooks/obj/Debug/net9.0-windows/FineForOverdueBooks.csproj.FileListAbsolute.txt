@@ -1,0 +1,16 @@
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\bin\Debug\net9.0-windows\FineForOverdueBooks.exe
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\bin\Debug\net9.0-windows\FineForOverdueBooks.deps.json
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\bin\Debug\net9.0-windows\FineForOverdueBooks.runtimeconfig.json
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\bin\Debug\net9.0-windows\FineForOverdueBooks.dll
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\bin\Debug\net9.0-windows\FineForOverdueBooks.pdb
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\obj\Debug\net9.0-windows\FineForOverdueBooks.Form1.resources
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\obj\Debug\net9.0-windows\FineForOverdueBooks.csproj.GenerateResource.cache
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\obj\Debug\net9.0-windows\FineForOverdueBooks.GeneratedMSBuildEditorConfig.editorconfig
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\obj\Debug\net9.0-windows\FineForOverdueBooks.AssemblyInfoInputs.cache
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\obj\Debug\net9.0-windows\FineForOverdueBooks.AssemblyInfo.cs
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\obj\Debug\net9.0-windows\FineForOverdueBooks.csproj.CoreCompileInputs.cache
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\obj\Debug\net9.0-windows\FineForOverdueBooks.dll
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\obj\Debug\net9.0-windows\refint\FineForOverdueBooks.dll
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\obj\Debug\net9.0-windows\FineForOverdueBooks.pdb
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\obj\Debug\net9.0-windows\FineForOverdueBooks.genruntimeconfig.cache
+P:\scripts\c#\FineForOverdueBooks\FineForOverdueBooks\obj\Debug\net9.0-windows\ref\FineForOverdueBooks.dll

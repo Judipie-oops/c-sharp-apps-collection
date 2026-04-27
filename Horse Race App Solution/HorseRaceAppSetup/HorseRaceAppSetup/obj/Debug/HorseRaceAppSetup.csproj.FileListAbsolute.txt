@@ -1,0 +1,22 @@
+C:\Users\ryanp\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\bin\Debug\HorseRaceAppSetup.exe.config
+C:\Users\ryanp\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\bin\Debug\HorseRaceAppSetup.exe
+C:\Users\ryanp\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\bin\Debug\HorseRaceAppSetup.pdb
+C:\Users\ryanp\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.csproj.AssemblyReference.cache
+C:\Users\ryanp\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.csproj.SuggestedBindingRedirects.cache
+C:\Users\ryanp\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.Form1.resources
+C:\Users\ryanp\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.Properties.Resources.resources
+C:\Users\ryanp\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.csproj.GenerateResource.cache
+C:\Users\ryanp\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.csproj.CoreCompileInputs.cache
+C:\Users\ryanp\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.exe
+C:\Users\ryanp\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.pdb
+C:\Users\Ryan Patton\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\bin\Debug\HorseRaceAppSetup.exe.config
+C:\Users\Ryan Patton\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\bin\Debug\HorseRaceAppSetup.exe
+C:\Users\Ryan Patton\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\bin\Debug\HorseRaceAppSetup.pdb
+C:\Users\Ryan Patton\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.csproj.AssemblyReference.cache
+C:\Users\Ryan Patton\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.csproj.SuggestedBindingRedirects.cache
+C:\Users\Ryan Patton\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.Form1.resources
+C:\Users\Ryan Patton\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.Properties.Resources.resources
+C:\Users\Ryan Patton\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.csproj.GenerateResource.cache
+C:\Users\Ryan Patton\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.csproj.CoreCompileInputs.cache
+C:\Users\Ryan Patton\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.exe
+C:\Users\Ryan Patton\OneDrive\FISD\BPA\CSharpBPA2022\Regional\HorseRaceAppSetup\HorseRaceAppSetup\obj\Debug\HorseRaceAppSetup.pdb

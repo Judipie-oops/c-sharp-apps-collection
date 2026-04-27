@@ -1,0 +1,16 @@
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\bin\Debug\net9.0-windows\workingWithBooleans.exe
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\bin\Debug\net9.0-windows\workingWithBooleans.deps.json
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\bin\Debug\net9.0-windows\workingWithBooleans.runtimeconfig.json
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\bin\Debug\net9.0-windows\workingWithBooleans.dll
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\bin\Debug\net9.0-windows\workingWithBooleans.pdb
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\obj\Debug\net9.0-windows\workingWithBooleans.frmMain.resources
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\obj\Debug\net9.0-windows\workingWithBooleans.csproj.GenerateResource.cache
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\obj\Debug\net9.0-windows\workingWithBooleans.GeneratedMSBuildEditorConfig.editorconfig
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\obj\Debug\net9.0-windows\workingWithBooleans.AssemblyInfoInputs.cache
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\obj\Debug\net9.0-windows\workingWithBooleans.AssemblyInfo.cs
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\obj\Debug\net9.0-windows\workingWithBooleans.csproj.CoreCompileInputs.cache
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\obj\Debug\net9.0-windows\workingWithBooleans.dll
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\obj\Debug\net9.0-windows\refint\workingWithBooleans.dll
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\obj\Debug\net9.0-windows\workingWithBooleans.pdb
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\obj\Debug\net9.0-windows\workingWithBooleans.genruntimeconfig.cache
+P:\scripts\c#\workingWithBooleans\workingWithBooleans\obj\Debug\net9.0-windows\ref\workingWithBooleans.dll

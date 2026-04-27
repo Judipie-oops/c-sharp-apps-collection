@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "CS _330_ContestantNumber/1.0.0": {
+        "runtime": {
+          "CS _330_ContestantNumber.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CS _330_ContestantNumber/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
