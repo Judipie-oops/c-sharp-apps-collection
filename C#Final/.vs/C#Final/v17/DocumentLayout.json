@@ -1,0 +1,63 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PS27JHakes\\Desktop\\C#Final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E76BD0E-1EA9-4A3F-A4BD-30C799FAB217}|C#Final\\C#Final.csproj|c:\\users\\ps27jhakes\\desktop\\c#final\\c#final\\elf energy units.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1E76BD0E-1EA9-4A3F-A4BD-30C799FAB217}|C#Final\\C#Final.csproj|solutionrelative:c#final\\elf energy units.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E76BD0E-1EA9-4A3F-A4BD-30C799FAB217}|C#Final\\C#Final.csproj|c:\\users\\ps27jhakes\\desktop\\c#final\\c#final\\elf energy units.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E76BD0E-1EA9-4A3F-A4BD-30C799FAB217}|C#Final\\C#Final.csproj|solutionrelative:c#final\\elf energy units.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 96,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Elf Energy Units.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PS27JHakes\\Desktop\\C#Final\\C#Final\\Elf Energy Units.cs",
+              "RelativeDocumentMoniker": "C#Final\\Elf Energy Units.cs",
+              "ToolTip": "C:\\Users\\PS27JHakes\\Desktop\\C#Final\\C#Final\\Elf Energy Units.cs [Design]",
+              "RelativeToolTip": "C#Final\\Elf Energy Units.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T18:04:06.274Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 182,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Elf Energy Units.cs",
+              "DocumentMoniker": "C:\\Users\\PS27JHakes\\Desktop\\C#Final\\C#Final\\Elf Energy Units.cs",
+              "RelativeDocumentMoniker": "C#Final\\Elf Energy Units.cs",
+              "ToolTip": "C:\\Users\\PS27JHakes\\Desktop\\C#Final\\C#Final\\Elf Energy Units.cs",
+              "RelativeToolTip": "C#Final\\Elf Energy Units.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwBEBAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T01:36:28.789Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

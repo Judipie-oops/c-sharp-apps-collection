@@ -1,0 +1,2 @@
+C:\Users\PS27JHakes\Desktop\C#Final\C#Final\bin\Release\net9.0-windows\win-x64\publish\C#Final.pdb
+C:\Users\PS27JHakes\Desktop\C#Final\C#Final\bin\Release\net9.0-windows\win-x64\publish\C#Final.exe
